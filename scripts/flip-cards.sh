@@ -91,9 +91,18 @@ for entry in "${MAP[@]}"; do
   src="${PAGES[$((page - 1))]}"
   w=$(identify -format %w "$src"); h=$(identify -format %h "$src")
   # Left half = front, right half = back. Trim the white page margin; on the back
-  # the card's grey outline is what trim finds.
-  convert "$src" -crop "$((w / 2))x${h}+0+0" +repage -fuzz 4% -trim +repage "$WORK/f.png"
-  convert "$src" -crop "$((w / 2))x${h}+$((w / 2))+0" +repage -fuzz 4% -trim +repage "$WORK/b.png"
+  # the card's grey outline is what trim finds. The bottom 6% of the page is
+  # ignored: several pages (9, 24, 30-36) have stray marks below the card that
+  # would otherwise stretch the crop and leave a white band under the card.
+  ch_win=$(( h * 94 / 100 ))
+  convert "$src" -crop "$((w / 2))x${ch_win}+0+0" +repage -fuzz 4% -trim +repage "$WORK/f.png"
+  convert "$src" -crop "$((w / 2))x${ch_win}+$((w / 2))+0" +repage -fuzz 4% -trim +repage "$WORK/b.png"
+  for side in f b; do  # a crop that is not card-shaped means a stray mark got in
+    r=$(identify -format '%[fx:w/h*1000]' "$WORK/$side.png"); r=${r%.*}
+    if (( r < 640 || r > 710 )); then
+      echo "Page $page ($slug, $([[ $side == f ]] && echo front || echo back)): crop is not card-shaped (w/h=0.$r). Check this page." >&2; exit 1
+    fi
+  done
   # Both sides to exactly the same size, so they line up when flipped.
   cw=$(( $(identify -format %w "$WORK/f.png") < $(identify -format %w "$WORK/b.png") ? $(identify -format %w "$WORK/f.png") : $(identify -format %w "$WORK/b.png") ))
   ch=$(( $(identify -format %h "$WORK/f.png") < $(identify -format %h "$WORK/b.png") ? $(identify -format %h "$WORK/f.png") : $(identify -format %h "$WORK/b.png") ))

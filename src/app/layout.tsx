@@ -5,6 +5,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { Providers } from "@/components/Providers";
 import { liveNav } from "@/lib/visibility";
+import { HideOnEmbed } from "@/components/HideOnEmbed";
 import "./globals.css";
 
 /**
@@ -62,7 +63,9 @@ export default function RootLayout({
         <Providers>
           <SiteHeader items={[...liveNav()]} />
           <main id="main">{children}</main>
-          <SiteFooter />
+          <HideOnEmbed>
+            <SiteFooter />
+          </HideOnEmbed>
         </Providers>
       </body>
     </html>

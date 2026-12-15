@@ -1,0 +1,365 @@
+{
+ "_source": "Generated from the Canva deck pages in canva/ by scripts/flip-cards.sh and scripts/flip-cards-alt.py.",
+ "cards": [
+  {
+   "group": "instruction",
+   "slug": "welcome",
+   "name": "Welcome",
+   "front": "/images/flip/instruction/welcome-front.webp",
+   "back": "/images/flip/instruction/welcome-back.webp",
+   "frontAlt": "Front of an instruction card. A cartoon brain with arms and legs stands between two speech bubbles: a red one reading 'Instead of…' and a green one reading 'Try this!'.",
+   "backAlt": "Instruction card \"Welcome\": What are The Signal Cards? The Signal Cards are a visual cue deck designed for children who experience the world a little differently, and the adults who want to understand them better. Why do they exist? Some children are often misunderstood. Their behaviour is frequently mistaken for defiance, laziness, or attitude. In reality, their brain is just working in its own unique way. What they do: These cards help adults respond with understanding instead of correction, and help children recognise and communicate what they are feeling within.",
+   "hidden": true
+  },
+  {
+   "group": "instruction",
+   "slug": "whats-in-the-packet",
+   "name": "What is in the packet",
+   "front": "/images/flip/instruction/whats-in-the-packet-front.webp",
+   "back": "/images/flip/instruction/whats-in-the-packet-back.webp",
+   "frontAlt": "Front of an instruction card. A cartoon brain with arms and legs stands between two speech bubbles: a red one reading 'Instead of…' and a green one reading 'Try this!'.",
+   "backAlt": "Instruction card \"What is in the packet\": You will find two sets of cards inside. Purple Dot Cards: For Grown-Ups - 20 cards for parents, teachers, tutors, or any adult supporting the child. Each card describes a behaviour and helps you with what to say or do. Yellow Dot Cards: For Me - 10 cards for the child. Each card explains what might be happening and gives them a simple way to understand and respond. How to tell them apart? Check the dot in the top corner of every card. Purple means grown-up. Yellow means the child.",
+   "hidden": false
+  },
+  {
+   "group": "instruction",
+   "slug": "getting-started",
+   "name": "Getting started",
+   "front": "/images/flip/instruction/getting-started-front.webp",
+   "back": "/images/flip/instruction/getting-started-back.webp",
+   "frontAlt": "Front of an instruction card. A cartoon brain with arms and legs stands between two speech bubbles: a red one reading 'Instead of…' and a green one reading 'Try this!'.",
+   "backAlt": "Instruction card \"Getting started\": Step 1: Before showing anything to your child, sit with the purple cards alone. Read through each one so you understand the system and feel comfortable with it. Step 2: Introduce the yellow cards to your child. Find a calm, relaxed moment and not during a difficult situation. Sit together and go through the yellow cards one by one. Read them out loud and talk about which ones seem most familiar to your child. What they do?: Choose a starting set. You do not need to use all the cards at once. Together with your child, pick 3 to 5 or more yellow cards that seem most relevant currently. Set the rest aside for later.",
+   "hidden": false
+  },
+  {
+   "group": "instruction",
+   "slug": "using-them-every-day",
+   "name": "Using them every day",
+   "front": "/images/flip/instruction/using-them-every-day-front.webp",
+   "back": "/images/flip/instruction/using-them-every-day-back.webp",
+   "frontAlt": "Front of an instruction card. A cartoon brain with arms and legs stands between two speech bubbles: a red one reading 'Instead of…' and a green one reading 'Try this!'.",
+   "backAlt": "Instruction card \"Using them every day\": For the child: Place the chosen yellow cards somewhere your child can see them every day. It could be their desk, bedside table, or the fridge. They do not need to read them actively. Seeing them regularly is enough. For the grown-up: Keep your purple cards somewhere easy to access. When you notice a behaviour, find the matching card and follow its guidance. Remember: These cards work through familiarity and not rules. The more your child sees them, the more natural they become.",
+   "hidden": false
+  },
+  {
+   "group": "instruction",
+   "slug": "in-a-difficult-moment",
+   "name": "In a difficult moment",
+   "front": "/images/flip/instruction/in-a-difficult-moment-front.webp",
+   "back": "/images/flip/instruction/in-a-difficult-moment-back.webp",
+   "frontAlt": "Front of an instruction card. A cartoon brain with arms and legs stands between two speech bubbles: a red one reading 'Instead of…' and a green one reading 'Try this!'.",
+   "backAlt": "Instruction card \"In a difficult moment\": When something is happening: Find the purple card that matches what you are seeing. Read the \"What to say / do\" section and follow it calmly. You do not need to express anything else. What not to do: Do not hand the card to the child while they are upset. Do not explain the card to them at the moment. Simply follow its guidance and remain calm. After the moment: Once things are calm, you can talk about what happened together if the child is ready. There is no rush and no pressure.The yellow cards are not for difficult moments. They are for calm times only, and are for building self-awareness and gradual confidence.",
+   "hidden": false
+  },
+  {
+   "group": "instruction",
+   "slug": "things-to-remember",
+   "name": "Things to remember",
+   "front": "/images/flip/instruction/things-to-remember-front.webp",
+   "back": "/images/flip/instruction/things-to-remember-back.webp",
+   "frontAlt": "Front of an instruction card. A cartoon brain with arms and legs stands between two speech bubbles: a red one reading 'Instead of…' and a green one reading 'Try this!'.",
+   "backAlt": "Instruction card \"Things to remember\": A few gentle reminders: These cards work through familiarity and repetition. There is no wrong way to use them.Some cards will seem more useful than others and that is completely normal. Set the others aside and revisit them every few weeks to see if any new ones become relevant.Progress looks different for every child. Be patient with the process and celebrate the small moments of understanding.Words by Shreya Kochar. Design by Anisha Kochar.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "happy",
+   "name": "Happy / Engaged",
+   "front": "/images/flip/grownup/happy-front.webp",
+   "back": "/images/flip/grownup/happy-back.webp",
+   "frontAlt": "Card: Happy, Engaged. A smiling boy on a warm yellow and orange background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Happy / Engaged grown-up card (purple dot). Explain: A happy face means your child is enjoying themselves and fully engaged in what they are doing right now. What to say / do: Smile back and keep doing what you are doing. This is a great moment to build connection. Keep playing or chatting. Practice: Practice making a happy face in a mirror together. Play \"Guess the Emotion\" where you take turns making different faces and spot the happy one.",
+   "hidden": false
+  },
+  {
+   "group": "child",
+   "slug": "happy",
+   "name": "Happy / Engaged",
+   "front": "/images/flip/child/happy-front.webp",
+   "back": "/images/flip/child/happy-back.webp",
+   "frontAlt": "Card: Happy, Engaged. A smiling boy on a warm yellow and orange background. Yellow dot: child's card.",
+   "backAlt": "Back of the Happy / Engaged child's card (yellow dot). Did you know? When someone looks happy, it means they are enjoying themselves right now. That is a great signal that things are going well. Try this: Smile back and keep doing what you are doing. This is a good time to keep playing or talking together. Practice: Practice \"Guess the Emotion\" with someone you trust. Take turns making different faces and see if you can spot the happy one.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "neutral",
+   "name": "Neutral / Not interested",
+   "front": "/images/flip/grownup/neutral-front.webp",
+   "back": "/images/flip/grownup/neutral-back.webp",
+   "frontAlt": "Card: Neutral, Not interested. A girl with dark curly hair and a calm, flat expression on a teal background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Neutral / Not interested grown-up card (purple dot). Explain: A neutral face means your child might not be interested, or could be calm and thinking. It does not always mean something is wrong. What to say / do: Ask a gentle question like, \"How are you feeling right now?\" and listen calmly without jumping to conclusions. Practice: Teach your child to pause, give space, and choose a calm response. Practice this with toys or stuffed animals.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "angry",
+   "name": "Angry / Annoyed",
+   "front": "/images/flip/grownup/angry-front.webp",
+   "back": "/images/flip/grownup/angry-back.webp",
+   "frontAlt": "Card: Angry, Annoyed. A girl with pigtails frowning with her arms crossed on a red background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Angry / Annoyed grown-up card (purple dot). Explain: This face signals that your child is very upset or distressed. It means something doesn't feel okay for them right now. What to say / do: Pause and stop what you are doing. Give your child space to calm down without saying anything. Practice: Use toys to practice noticing the angry face. Have the toys \"stop and move away\" to show how to give someone space.",
+   "hidden": false
+  },
+  {
+   "group": "child",
+   "slug": "angry",
+   "name": "Angry / Annoyed",
+   "front": "/images/flip/child/angry-front.webp",
+   "back": "/images/flip/child/angry-back.webp",
+   "frontAlt": "Card: Angry, Annoyed. A girl with pigtails frowning with her arms crossed on a red background. Yellow dot: child's card.",
+   "backAlt": "Back of the Angry / Annoyed child's card (yellow dot). Did you know? Feeling angry means something doesn't feel okay right now. That feeling is real and valid. Try this: Stop. Take a big breath. Give yourself some space before you do anything else. Practice: Practice \"stop and breathe\". When something makes you angry, stop, take one breath, then decide what to do next.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "confused",
+   "name": "Confused / Unsure",
+   "front": "/images/flip/grownup/confused-front.webp",
+   "back": "/images/flip/grownup/confused-back.webp",
+   "frontAlt": "Card: Confused, Unsure. A girl with her hand on her chin and a puzzled look on a green and teal background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Confused / Unsure grown-up card (purple dot). Explain: When your child looks confused it means they don't quite understand what is happening right now. What to say / do: Slow down and simplify. Ask, \"Would you like me to explain it a different way?\" and wait for them to respond. Practice: Take turns explaining simple things to each other. Practice noticing the confused face and stopping to try a different explanation.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "uncomfortable",
+   "name": "Uncomfortable / Needs space",
+   "front": "/images/flip/grownup/uncomfortable-front.webp",
+   "back": "/images/flip/grownup/uncomfortable-back.webp",
+   "frontAlt": "Card: Uncomfortable, Needs space. A boy wincing with clenched teeth on a blue background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Uncomfortable / Needs space grown-up card (purple dot). Explain: This expression is a silent request for a pause. It means your child is feeling uneasy and needs a little room. What to say / do: Practice the \"Stop and Step Back\" rule. Take a breath and give your child physical space without asking questions. Practice: Play a game of \"Freeze.\" When someone makes this face, everyone freezes and takes a step back to reset.",
+   "hidden": false
+  },
+  {
+   "group": "child",
+   "slug": "uncomfortable",
+   "name": "Uncomfortable / Needs space",
+   "front": "/images/flip/child/uncomfortable-front.webp",
+   "back": "/images/flip/child/uncomfortable-back.webp",
+   "frontAlt": "Card: Uncomfortable, Needs space. A boy wincing with clenched teeth on a blue background. Yellow dot: child's card.",
+   "backAlt": "Back of the Uncomfortable / Needs space child's card (yellow dot). Did you know? Sometimes you might feel uneasy or crowded. That feeling is your body telling you it needs a little room. Try this: It's okay to take a step back. You can say, \"I need a little space please.\" Practice: Practice saying \"I need space\" with someone you trust so it feels easy to say when you really mean it.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "sad",
+   "name": "Sad / Down",
+   "front": "/images/flip/grownup/sad-front.webp",
+   "back": "/images/flip/grownup/sad-back.webp",
+   "frontAlt": "Card: Sad, Down. A girl with long brown hair and a downcast face on a purple background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Sad / Down grown-up card (purple dot). Explain: This face shows that someone might be feeling sad or hurt. It means, \"I need a little kindness or comfort right now.\" What to say / do: Use gentle words or ask, \"Are you okay?\" Sit quietly next to them if they don't want to talk. Your presence is enough. Practice: Use role-play with toys to practice caring responses. Draw a picture together of things that make a sad person feel better.",
+   "hidden": false
+  },
+  {
+   "group": "child",
+   "slug": "sad",
+   "name": "Sad / Down",
+   "front": "/images/flip/child/sad-front.webp",
+   "back": "/images/flip/child/sad-back.webp",
+   "frontAlt": "Card: Sad, Down. A girl with long brown hair and a downcast face on a purple background. Yellow dot: child's card.",
+   "backAlt": "Back of the Sad / Down child's card (yellow dot). Did you know? When someone looks sad, it means they might be feeling hurt or upset inside. They might need a little kindness right now. Try this: You can say gently, \"Are you okay?\" or just sit quietly next to them. Sometimes being there is enough. Practice: Practice with a toy or teddy bear. Make a sad face and think about what would make you feel better. Then try doing that for someone else.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "frustrated",
+   "name": "Frustrated / Upset",
+   "front": "/images/flip/grownup/frustrated-front.webp",
+   "back": "/images/flip/grownup/frustrated-back.webp",
+   "frontAlt": "Card: Frustrated, Upset. A girl with curly hair gritting her teeth on a deep red background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Frustrated / Upset grown-up card (purple dot). Explain: This face signals that someone is feeling \"stuck\" or overwhelmed by a task. It means, \"This is really hard for me right now.\" What to say / do: Offer a little bit of help or give them space to try again. You can ask, \"Would you like some help, or do you need a minute?\" Practice: Act out a \"tricky task\" together, like building a very tall tower. Practice recognizing when the frustration face starts to appear.",
+   "hidden": false
+  },
+  {
+   "group": "child",
+   "slug": "frustrated",
+   "name": "Frustrated / Upset",
+   "front": "/images/flip/child/frustrated-front.webp",
+   "back": "/images/flip/child/frustrated-back.webp",
+   "frontAlt": "Card: Frustrated, Upset. A girl with curly hair gritting her teeth on a deep red background. Yellow dot: child's card.",
+   "backAlt": "Back of the Frustrated / Upset child's card (yellow dot). Did you know? Feeling frustrated means something feels really hard right now. That doesn't mean you can't do it. Try this: Take a breath and say, \"This is really hard for me. Can I have some help?\" Practice: Next time something feels tricky, try saying how you feel out loud instead of keeping it inside.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "forgetting",
+   "name": "Forgetting / Full brain",
+   "front": "/images/flip/grownup/forgetting-front.webp",
+   "back": "/images/flip/grownup/forgetting-back.webp",
+   "frontAlt": "Card: Forgetting, Full brain. A boy with curly hair looking worried on a pink background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Forgetting / Full brain grown-up card (purple dot). Explain: Forgetting happens when the brain is too full! It’s like a bucket that is overflowing sometimes things just fall out. It is not your fault. What to say / do: Say, \"It's okay to forget. Let's write it down so your brain doesn't have to work so hard.\" Practice: Practice writing down simple tasks or drawing a quick picture of a \"to-do\" item. Check it off together once it's finished!",
+   "hidden": false
+  },
+  {
+   "group": "child",
+   "slug": "forgetting",
+   "name": "Forgetting / Full brain",
+   "front": "/images/flip/child/forgetting-front.webp",
+   "back": "/images/flip/child/forgetting-back.webp",
+   "frontAlt": "Card: Forgetting, Full brain. A boy with curly hair looking worried on a pink background. Yellow dot: child's card.",
+   "backAlt": "Back of the Forgetting / Full brain child's card (yellow dot). Did you know? Sometimes your brain has so many things in it that some things fall out. This is not your fault. Try this: Write it down or draw it so your brain doesn't have to hold everything at once. Practice: Practice writing or drawing one thing you need to remember each day. Check it off when it's done.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "daydreaming",
+   "name": "Daydreaming / Distracted",
+   "front": "/images/flip/grownup/daydreaming-front.webp",
+   "back": "/images/flip/grownup/daydreaming-back.webp",
+   "frontAlt": "Card: Daydreaming, Distracted. A girl with a black bob gazing sideways under a thought bubble on a peach background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Daydreaming / Distracted grown-up card (purple dot). Explain: Daydreaming means your child's brain is busy thinking or imagining something. It doesn't mean they are ignoring you. Their mind just wandered for a moment. What to say / do: Gently bring them back by saying, \"Tell me one thing you were thinking about,\" then guide them back to the task. Practice: Play a quick \"pause and share\" game. Pause during an activity, share one thought each, then return to the task together.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "outbursts",
+   "name": "Outbursts / Meltdowns",
+   "front": "/images/flip/grownup/outbursts-front.webp",
+   "back": "/images/flip/grownup/outbursts-back.webp",
+   "frontAlt": "Card: Outbursts, Meltdowns. A boy with his arms crossed, shouting, on a green background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Outbursts / Meltdowns grown-up card (purple dot). Explain: Outbursts happen when feelings get too big for the body to handle. It means, “I’m overwhelmed right now.” What to say / do: Stay calm and say, “Let’s go to our cool-down spot.” Help them move to a quiet, safe space. Practice: Practice using the calm-down area when already calm so it feels safe and familiar.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "repeating-questions",
+   "name": "Repeating questions / Processing",
+   "front": "/images/flip/grownup/repeating-questions-front.webp",
+   "back": "/images/flip/grownup/repeating-questions-back.webp",
+   "frontAlt": "Card: Repeating questions, Processing. A girl with curly hair, finger to her temple, thinking, on a lavender background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Repeating questions / Processing grown-up card (purple dot). Explain: Asking the same question again can mean your child needs reassurance or help remembering. What to say / do: Say, “That’s a good question, let’s write it down,” and create a small note or drawing together. Practice: Make simple “answer cards” or notes your child can check instead of asking again.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "talking-a-lot",
+   "name": "Talking a lot / Chatty",
+   "front": "/images/flip/grownup/talking-a-lot-front.webp",
+   "back": "/images/flip/grownup/talking-a-lot-back.webp",
+   "frontAlt": "Card: Talking a lot, Chatty. A girl with pigtails mid-sentence under a speech bubble on a coral background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Talking a lot / Chatty grown-up card (purple dot). Explain: Talking a lot can mean your child's brain is moving very fast or they are excited. It is not intentional. What to say / do: Say, \"Let's share, then pause,\" and agree on a hand signal together beforehand so your child knows when it's time to stop. Practice: Practice turn-taking games where each person speaks then pauses for the other. Keep it light and fun.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "forgetful-daily",
+   "name": "Forgetful daily / Memory gap",
+   "front": "/images/flip/grownup/forgetful-daily-front.webp",
+   "back": "/images/flip/grownup/forgetful-daily-back.webp",
+   "frontAlt": "Card: Forgetful daily, Memory gap. A boy with brown curls looking unsure on a pastel pink and blue background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Forgetful daily / Memory gap grown-up card (purple dot). Explain: Sometimes daily tasks can slip out of the brain, especially when there are many things to remember at once. This does not mean someone is lazy or not trying. What to say / do: Say, “Let’s make a quick reminder together,” and use a checklist, sticky note, or picture chart to help keep track of tasks. Practice: Practice using simple daily routines like checking a backpack, brushing teeth, or packing items in the same order each day.",
+   "hidden": false
+  },
+  {
+   "group": "child",
+   "slug": "forgetful-daily",
+   "name": "Forgetful daily / Memory gap",
+   "front": "/images/flip/child/forgetful-daily-front.webp",
+   "back": "/images/flip/child/forgetful-daily-back.webp",
+   "frontAlt": "Card: Forgetful daily, Memory gap. A boy with brown curls looking unsure on a pastel pink and blue background. Yellow dot: child's card.",
+   "backAlt": "Back of the Forgetful daily / Memory gap child's card (yellow dot). Did you know? Daily tasks can slip out of your brain when there is a lot to remember at once. This does not mean you are lazy or not trying. Try this: Make a checklist or draw a picture of what you need to do each day. Check things off as you go. Practice: Practice checking your list every morning for things like your backpack, teeth, and belongings.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "messy-space",
+   "name": "Messy space / Untidy",
+   "front": "/images/flip/grownup/messy-space-front.webp",
+   "back": "/images/flip/grownup/messy-space-back.webp",
+   "frontAlt": "Card: Messy space, Untidy. A boy with his hands raised and an uncertain look on an orange and pink background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Messy space / Untidy grown-up card (purple dot). Explain: Keeping things organized is a skill that takes practice. A messy space doesn't mean your child doesn't care. What to say / do: Say, \"Let's tidy for 2 minutes together,\" and clean one small area side by side with them. Practice: Use a timer and make it a quick \"clean-up challenge.\" Celebrate finishing even just one small area together.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "lagging",
+   "name": "Lagging / Slow start",
+   "front": "/images/flip/grownup/lagging-front.webp",
+   "back": "/images/flip/grownup/lagging-back.webp",
+   "frontAlt": "Card: Lagging, Slow start. A girl with hair buns and her arms crossed, looking tired, on a mint green background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Lagging / Slow start grown-up card (purple dot). Explain: Sometimes a task feels too big for your child and it's hard for them to begin. What to say / do: Say, \"Let's just do step one together,\" and focus only on starting — not finishing. Practice: Help your child break tasks into tiny steps and celebrate completing just the first one together.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "missing-cues",
+   "name": "Missing cues / Unaware",
+   "front": "/images/flip/grownup/missing-cues-front.webp",
+   "back": "/images/flip/grownup/missing-cues-back.webp",
+   "frontAlt": "Card: Missing cues, Unaware. A girl with long blonde hair and a blank look on a grey and lavender background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Missing cues / Unaware grown-up card (purple dot). Explain: Sometimes it’s hard to understand other people’s faces, tone, or body language. What to say / do: Gently explain: “That face means they felt hurt,” and connect the feeling to the expression. Practice: Play “guess the emotion” with faces, pictures, or role-play.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "noise-hurts",
+   "name": "Noise hurts / Overwhelmed",
+   "front": "/images/flip/grownup/noise-hurts-front.webp",
+   "back": "/images/flip/grownup/noise-hurts-back.webp",
+   "frontAlt": "Card: Noise hurts, Overwhelmed. A boy covering his ears and wincing on a dark blue-purple background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Noise hurts / Overwhelmed grown-up card (purple dot). Explain: Some sounds can feel too loud or uncomfortable, even if they don’t bother others. What to say / do: Say, “You can use headphones or a quiet spot,” and offer tools to help. Practice: Practice choosing a quiet space or using headphones before things feel overwhelming.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "time-struggles",
+   "name": "Time struggles / Overtasked",
+   "front": "/images/flip/grownup/time-struggles-front.webp",
+   "back": "/images/flip/grownup/time-struggles-back.webp",
+   "frontAlt": "Card: Time struggles, Overtasked. A boy in a cream hoodie beside a wall clock on a teal background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Time struggles / Overtasked grown-up card (purple dot). Explain: Understanding time can be tricky, minutes don’t always “feel” real. What to say / do: Say, “Let’s set a timer together,” and make time visible. Practice: Use visual timers and check them together during tasks.",
+   "hidden": false
+  },
+  {
+   "group": "child",
+   "slug": "time-struggles",
+   "name": "Time struggles / Overtasked",
+   "front": "/images/flip/child/time-struggles-front.webp",
+   "back": "/images/flip/child/time-struggles-back.webp",
+   "frontAlt": "Card: Time struggles, Overtasked. A boy in a cream hoodie beside a wall clock on a teal background. Yellow dot: child's card.",
+   "backAlt": "Back of the Time struggles / Overtasked child's card (yellow dot). Did you know? Time can feel confusing. Minutes don't always feel real until you can actually see them. Try this: Ask a grown-up to set a timer with you so you can see the time moving. Practice: Practice using a visual timer during tasks so seeing time starts to feel normal.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "many-steps",
+   "name": "Many steps / Overload",
+   "front": "/images/flip/grownup/many-steps-front.webp",
+   "back": "/images/flip/grownup/many-steps-back.webp",
+   "frontAlt": "Card: Many steps, Overload. A worried girl holding a fan of numbered step cards on a pink background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Many steps / Overload grown-up card (purple dot). Explain: Too many steps at once can overload the brain and make it hard to remember what to do. What to say / do: Say, “Let’s draw the steps like a comic,” and break it into simple pictures. Practice: Turn tasks into step-by-step drawings or checklists.",
+   "hidden": false
+  },
+  {
+   "group": "child",
+   "slug": "many-steps",
+   "name": "Many steps / Overload",
+   "front": "/images/flip/child/many-steps-front.webp",
+   "back": "/images/flip/child/many-steps-back.webp",
+   "frontAlt": "Card: Many steps, Overload. A worried girl holding a fan of numbered step cards on a pink background. Yellow dot: child's card.",
+   "backAlt": "Back of the Many steps / Overload child's card (yellow dot). Did you know? When there are too many steps at once, your brain can get very full. That is not a problem with you. Try this: Ask a grown-up to show you just one step at a time. You can say, \"Can you show me just the first step?\" Practice: Practice breaking big things into tiny steps. Try drawing each step as a small picture.",
+   "hidden": false
+  },
+  {
+   "group": "grownup",
+   "slug": "fast-thinking",
+   "name": "Fast thinking / Jumping topics",
+   "front": "/images/flip/grownup/fast-thinking-front.webp",
+   "back": "/images/flip/grownup/fast-thinking-back.webp",
+   "frontAlt": "Card: Fast thinking, Jumping topics. A girl with a black bob surrounded by swirling question marks on a yellow background. Purple dot: grown-up card.",
+   "backAlt": "Back of the Fast thinking / Jumping topics grown-up card (purple dot). Explain: Sometimes your child's brain moves very quickly from one thought to another. This does not mean they are ignoring you. What to say / do: Calmly say, \"Let's go back to one idea,\" and help them return without making them feel embarrassed. Practice: Play simple conversation games where each person repeats the last idea before adding a new one.",
+   "hidden": false
+  },
+  {
+   "group": "child",
+   "slug": "fast-thinking",
+   "name": "Fast thinking / Jumping topics",
+   "front": "/images/flip/child/fast-thinking-front.webp",
+   "back": "/images/flip/child/fast-thinking-back.webp",
+   "frontAlt": "Card: Fast thinking, Jumping topics. A girl with a black bob surrounded by swirling question marks on a yellow background. Yellow dot: child's card.",
+   "backAlt": "Back of the Fast thinking / Jumping topics child's card (yellow dot). Did you know? Sometimes your brain moves very fast from one thought to another. That is just how your brain works. Try this: When you notice your thoughts jumping, take a breath and say, \"Wait, let me go back to what I was saying.\" Practice: Play a game where you repeat the last idea before adding a new one. It helps your thoughts stay connected.",
+   "hidden": false
+  }
+ ]
+}

@@ -7,6 +7,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { Menu, X } from "lucide-react";
 import clsx from "clsx";
 import { site } from "@content/site";
+import { isEmbedPath } from "@/components/HideOnEmbed";
 
 /** "/about/" and "/about" are the same page. */
 const norm = (path: string) => path.replace(/\/+$/, "") || "/";
@@ -33,6 +34,9 @@ export function SiteHeader({ items }: { items: NavItem[] }) {
 
   // Close the mobile menu on navigation, otherwise it stays open over the new page.
   useEffect(() => setOpen(false), [pathname]);
+
+  // Embedded pages (shown inside Wix) carry no site header.
+  if (isEmbedPath(pathname)) return null;
 
   return (
     <header className="sticky top-0 z-50 border-b-2 border-navy bg-paper">
