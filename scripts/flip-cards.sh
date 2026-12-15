@@ -18,7 +18,8 @@ set -euo pipefail
 
 IN="${1:?usage: flip-cards.sh <deck.pdf | pages-folder> <output-folder>}"
 OUT="${2:?usage: flip-cards.sh <deck.pdf | pages-folder> <output-folder>}"
-TARGET_W=930   # output card width in px: 2x what a ~460px-wide card needs
+TARGET_W=928   # every card comes out exactly TARGET_W x TARGET_H, so a grid of
+TARGET_H=1364  # them lines up (2x what a ~460px-wide card needs; deck ratio)
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 
@@ -96,8 +97,11 @@ for entry in "${MAP[@]}"; do
   # Both sides to exactly the same size, so they line up when flipped.
   cw=$(( $(identify -format %w "$WORK/f.png") < $(identify -format %w "$WORK/b.png") ? $(identify -format %w "$WORK/f.png") : $(identify -format %w "$WORK/b.png") ))
   ch=$(( $(identify -format %h "$WORK/f.png") < $(identify -format %h "$WORK/b.png") ? $(identify -format %h "$WORK/f.png") : $(identify -format %h "$WORK/b.png") ))
-  tw=$(( cw < TARGET_W ? cw : TARGET_W ))          # never upscale
-  th=$(( ch * tw / cw ))
+  if (( cw * 10 >= TARGET_W * 9 )); then            # full-size source (within 10%)
+    tw=$TARGET_W; th=$TARGET_H                      # one fixed size for every card
+  else
+    tw=$cw; th=$ch                                  # small source: never upscale
+  fi
   radius=$(( tw * 61 / 1000 ))                      # matches the deck's corner radius
   convert -size "${tw}x${th}" xc:black -fill white \
     -draw "roundrectangle 0,0 $((tw - 1)),$((th - 1)) ${radius},${radius}" "$WORK/mask.png"
